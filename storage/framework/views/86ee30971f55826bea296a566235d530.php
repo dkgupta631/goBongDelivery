@@ -74,11 +74,16 @@ $__split = function ($name, $params = []) {
 };
 [$__name, $__params] = $__split('website.popular-shop-list', []);
 
-$__html = app('livewire')->mount($__name, $__params, 'lw-1438766657-0', $__slots ?? [], get_defined_vars());
+$__key = null;
+
+$__key ??= \Livewire\Features\SupportCompiledWireKeys\SupportCompiledWireKeys::generateKey('lw-1438766657-0', $__key);
+
+$__html = app('livewire')->mount($__name, $__params, $__key);
 
 echo $__html;
 
 unset($__html);
+unset($__key);
 unset($__name);
 unset($__params);
 unset($__split);
@@ -93,11 +98,16 @@ $__split = function ($name, $params = []) {
 };
 [$__name, $__params] = $__split('website.shop-list', []);
 
-$__html = app('livewire')->mount($__name, $__params, 'lw-1438766657-1', $__slots ?? [], get_defined_vars());
+$__key = null;
+
+$__key ??= \Livewire\Features\SupportCompiledWireKeys\SupportCompiledWireKeys::generateKey('lw-1438766657-1', $__key);
+
+$__html = app('livewire')->mount($__name, $__params, $__key);
 
 echo $__html;
 
 unset($__html);
+unset($__key);
 unset($__name);
 unset($__params);
 unset($__split);

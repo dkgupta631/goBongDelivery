@@ -5,8 +5,8 @@
                 <h1 class="mb-0 hidden">📌<?php echo e(__('message.Recommended shops')); ?></h1>
                 <div class="owl-carousel vegetable-carousel justify-content-center">
 
-                    <!--[if BLOCK]><![endif]--><?php if(!empty($shopLists)): ?>
-                        <!--[if BLOCK]><![endif]--><?php $__currentLoopData = $shopLists; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $key => $row): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
+                    <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php if(!empty($shopLists)): ?>
+                        <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php $__currentLoopData = $shopLists; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $key => $row): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
                             <div class="border border-primary rounded position-relative vesitable-item">
                                 <div class="vesitable-img">
                                     <img src="<?php echo e(Storage::disk(config('filesystems.uploads'))->url($row->stor_photo ?? '') ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg'); ?>" class="promotion-img img-fluid w-100 rounded-top" alt="">
@@ -22,8 +22,8 @@
                                     </div>
                                 </div>
                             </div>
-                        <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?><!--[if ENDBLOCK]><![endif]-->
-                    <?php endif; ?><!--[if ENDBLOCK]><![endif]--> 
+                        <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
+                    <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?> 
                    
                    
                 </div>

@@ -4,11 +4,16 @@ $__split = function ($name, $params = []) {
 };
 [$__name, $__params] = $__split('filament-language-switch', []);
 
-$__html = app('livewire')->mount($__name, $__params, 'fls-outside-panels', $__slots ?? [], get_defined_vars());
+$__key = 'fls-outside-panels';
+
+$__key ??= \Livewire\Features\SupportCompiledWireKeys\SupportCompiledWireKeys::generateKey('lw-1796535111-0', $__key);
+
+$__html = app('livewire')->mount($__name, $__params, $__key);
 
 echo $__html;
 
 unset($__html);
+unset($__key);
 unset($__name);
 unset($__params);
 unset($__split);

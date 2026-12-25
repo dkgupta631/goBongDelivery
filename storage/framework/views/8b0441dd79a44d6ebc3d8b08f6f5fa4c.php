@@ -24,7 +24,7 @@
             max-width: fit-content !important;
         }
     </style>
-    <!--[if BLOCK]><![endif]--><?php if($isVisibleOutsidePanels): ?>
+    <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php if($isVisibleOutsidePanels): ?>
         <div class="<?php echo \Illuminate\Support\Arr::toCssClasses([
             'fls-display-on fixed w-fit flex p-4 z-50',
             'top-0' => str_contains($outsidePanelsPlacement, 'top'),
@@ -39,5 +39,5 @@
         </div>
     <?php else: ?>
         <?php echo $__env->make('filament-language-switch::switch', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
-    <?php endif; ?><!--[if ENDBLOCK]><![endif]-->
+    <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
 </div><?php /**PATH /Users/dkgupta/projects/goBongDelivery/resources/views/vendor/filament-language-switch/language-switch.blade.php ENDPATH**/ ?>

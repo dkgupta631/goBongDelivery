@@ -29,7 +29,7 @@
                             
                             <div class="nav-item dropdown">
                                 <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
-                                        <!--[if BLOCK]><![endif]--><?php if(session()->get('locale') == 'th-TH'): ?>
+                                        <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php if(session()->get('locale') == 'th-TH'): ?>
                                        <img src="<?php echo e(url('website/assets/flags/th.png')); ?>" alt="th-TH" height="23px" width="35px" class="flag-css">
                                         <?php elseif(session()->get('locale') == 'km'): ?>
                                         <img src="<?php echo e(url('website/assets/flags/kh.png')); ?>" alt="km" height="23px" width="35px" class="flag-css">
@@ -38,18 +38,18 @@
                                         <?php else: ?>
                                         <?php echo e(__('message.Language')); ?>
 
-                                        <?php endif; ?><!--[if ENDBLOCK]><![endif]-->
+                                        <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
                                 </a>
                                 <div class="dropdown-menu m-0 bg-secondary rounded-0">
                                    
-                                        <!--[if BLOCK]><![endif]--><?php $__empty_1 = true; $__currentLoopData = $languages; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $language): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); $__empty_1 = false; ?>
+                                        <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php $__empty_1 = true; $__currentLoopData = $languages; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $language): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); $__empty_1 = false; ?>
                                             <a href="<?php echo e(route('change.lang', ['lang' => $language->code])); ?>" class="dropdown-item">
                                                 <img src="<?php echo e(Storage::disk(config('filesystems.uploads'))->url($language->icon ?? '')); ?>" alt="en" height="23px" width="35px" class="flag-css">
                                                 <span><?php echo e($language->name); ?></span> 
                                             </a>
                                         <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); if ($__empty_1): ?>
                                             <a href="<?php echo e(route('change.lang', ['lang' => 'en'])); ?>" class="dropdown-item">English</a>
-                                        <?php endif; ?><!--[if ENDBLOCK]><![endif]-->
+                                        <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
 
                                 </div>
                             </div>

@@ -22,7 +22,7 @@
                 placement: 'bottom'
             }"
         >
-            <!--[if BLOCK]><![endif]--><?php if($isFlagsOnly || $hasFlags): ?>
+            <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php if($isFlagsOnly || $hasFlags): ?>
                 <?php if (isset($component)) { $__componentOriginal60e217af823498e4168aca8ae5c3e23e = $component; } ?>
 <?php if (isset($attributes)) { $__attributesOriginal60e217af823498e4168aca8ae5c3e23e = $attributes; } ?>
 <?php $component = Illuminate\View\AnonymousComponent::resolve(['view' => 'filament-language-switch::components.flag','data' => ['src' => $languageSwitch->getFlag(app()->getLocale()),'circular' => $isCircular,'alt' => $languageSwitch->getLabel(app()->getLocale()),'switch' => true]] + (isset($attributes) && $attributes instanceof Illuminate\View\ComponentAttributeBag ? $attributes->all() : [])); ?>
@@ -45,7 +45,7 @@
 <?php endif; ?>
             <?php else: ?>
                 <span class="font-semibold text-md"><?php echo e($languageSwitch->getCharAvatar(app()->getLocale())); ?></span>
-            <?php endif; ?><!--[if ENDBLOCK]><![endif]-->
+            <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
         </div>
      <?php $__env->endSlot(); ?>
 
@@ -59,8 +59,8 @@
 <?php $attributes = $attributes->except(\Illuminate\View\AnonymousComponent::ignoredParameterNames()); ?>
 <?php endif; ?>
 <?php $component->withAttributes(['class' => \Illuminate\View\Compilers\BladeCompiler::sanitizeComponentAttribute(\Illuminate\Support\Arr::toCssClasses(['!border-t-0 space-y-1 !p-2.5']))]); ?>
-        <!--[if BLOCK]><![endif]--><?php $__currentLoopData = $locales; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $locale): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
-            <!--[if BLOCK]><![endif]--><?php if(!app()->isLocale($locale)): ?>
+        <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php $__currentLoopData = $locales; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $locale): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
+            <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php if(!app()->isLocale($locale)): ?>
                 <button
                     type="button"
                     wire:click="changeLocale('<?php echo e($locale); ?>')"
@@ -79,7 +79,7 @@
                     ]); ?>"
                 >
 
-                    <!--[if BLOCK]><![endif]--><?php if($isFlagsOnly): ?>
+                    <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php if($isFlagsOnly): ?>
                         <?php if (isset($component)) { $__componentOriginal60e217af823498e4168aca8ae5c3e23e = $component; } ?>
 <?php if (isset($attributes)) { $__attributesOriginal60e217af823498e4168aca8ae5c3e23e = $attributes; } ?>
 <?php $component = Illuminate\View\AnonymousComponent::resolve(['view' => 'filament-language-switch::components.flag','data' => ['src' => $languageSwitch->getFlag($locale),'circular' => $isCircular,'alt' => $languageSwitch->getLabel($locale),'class' => 'w-7 h-7']] + (isset($attributes) && $attributes instanceof Illuminate\View\ComponentAttributeBag ? $attributes->all() : [])); ?>
@@ -101,7 +101,7 @@
 <?php unset($__componentOriginal60e217af823498e4168aca8ae5c3e23e); ?>
 <?php endif; ?>
                     <?php else: ?>
-                        <!--[if BLOCK]><![endif]--><?php if($hasFlags): ?>
+                        <?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if BLOCK]><![endif]--><?php endif; ?><?php if($hasFlags): ?>
                             <?php if (isset($component)) { $__componentOriginal60e217af823498e4168aca8ae5c3e23e = $component; } ?>
 <?php if (isset($attributes)) { $__attributesOriginal60e217af823498e4168aca8ae5c3e23e = $attributes; } ?>
 <?php $component = Illuminate\View\AnonymousComponent::resolve(['view' => 'filament-language-switch::components.flag','data' => ['src' => $languageSwitch->getFlag($locale),'circular' => $isCircular,'alt' => $languageSwitch->getLabel($locale),'class' => 'w-7 h-7']] + (isset($attributes) && $attributes instanceof Illuminate\View\ComponentAttributeBag ? $attributes->all() : [])); ?>
@@ -133,16 +133,16 @@
                                 <?php echo e($languageSwitch->getCharAvatar($locale)); ?>
 
                             </span>
-                        <?php endif; ?><!--[if ENDBLOCK]><![endif]-->
+                        <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
                         <span class="text-sm font-medium text-gray-600 hover:bg-transparent dark:text-gray-200">
                             <?php echo e($languageSwitch->getLabel($locale)); ?>
 
                         </span>
 
-                    <?php endif; ?><!--[if ENDBLOCK]><![endif]-->
+                    <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
                 </button>
-            <?php endif; ?><!--[if ENDBLOCK]><![endif]-->
-        <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?><!--[if ENDBLOCK]><![endif]-->
+            <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
+        <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
      <?php echo $__env->renderComponent(); ?>
 <?php endif; ?>
 <?php if (isset($__attributesOriginal66687bf0670b9e16f61e667468dc8983)): ?>
