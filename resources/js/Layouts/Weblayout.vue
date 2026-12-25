@@ -47,7 +47,7 @@ const  props  = usePage()
                                 </a>
                                 <div class="dropdown-menu m-0 bg-secondary rounded-0">
                                     <Link v-for="lang in $page.props.languages" :href="route('change.lang', { lang: lang.code })" class="dropdown-item">
-                                    <img :src="`/storage/${lang.icon}`" :alt="lang.code" height="23" width="35" class="flag-css me-2" /> {{ lang.name }}
+                                    <img :src="`${$page.props.storageUrl}/${lang.icon}`" :alt="lang.code" height="23" width="35" class="flag-css me-2" /> {{ lang.name }}
                                     </Link>
                                 </div>
                         </div>

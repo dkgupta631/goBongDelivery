@@ -4,6 +4,7 @@ namespace App\Http\Middleware;
 
 use Illuminate\Http\Request;
 use Inertia\Middleware;
+use Illuminate\Support\Facades\Storage;
 use App\Models\Cart;
 
 class HandleInertiaRequests extends Middleware
@@ -48,6 +49,8 @@ class HandleInertiaRequests extends Middleware
                     'greet' => fn () => $request->session()->get('greet')
                 ],
                 'appUrl' => config('app.url'),
+                // Base URL of uploaded images: /storage locally, the bucket URL on Laravel Cloud
+                'storageUrl' => rtrim(Storage::disk(config('filesystems.uploads'))->url(''), '/'),
                 'translations' => function () {
                     // If you’re using Laravel localization like resources/lang/en/message.php
                     return __('message');

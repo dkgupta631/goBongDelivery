@@ -1,5 +1,5 @@
 <script setup>
-    import { useForm } from '@inertiajs/vue3'
+    import { useForm, usePage } from '@inertiajs/vue3'
     // add dynamic input field components Satrt
     import  TextInput  from '../../Components/TextInput.vue'
      // add dynamic input field components END
@@ -18,7 +18,7 @@
 
     const preview = ref(
     props.customer.picture
-        ? `/storage/${props.customer.picture}`
+        ? `${usePage().props.storageUrl}/${props.customer.picture}`
         : `/website/assets/img/customers/avatar.jpg`  // dummy image
     )
 

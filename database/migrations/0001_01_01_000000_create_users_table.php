@@ -17,7 +17,8 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->string('phoneNumber')->nullable();
             $table->string('role')->nullable();
-            $table->timestamp('email_verified_at')->nullable();
+            // Used as a 1/0 "verified" flag by User::canAccessPanel(), not as a date.
+            $table->string('email_verified_at')->nullable()->default('1');
             $table->string('password')->nullable();
             $table->rememberToken();
             $table->timestamps();

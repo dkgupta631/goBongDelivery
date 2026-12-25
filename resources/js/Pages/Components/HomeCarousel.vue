@@ -10,7 +10,7 @@
                           <div v-for="(stor, i) in recommendedstors" :key="stor.id ?? i" class="card">
                             
                             <div class="card-image" @click="openMenu(stor.id)">
-                              <img :src="stor.stor_photo ? `/storage/${stor.stor_photo}` : placeholder" alt="" />
+                              <img :src="stor.stor_photo ? `${$page.props.storageUrl}/${stor.stor_photo}` : placeholder" alt="" />
                             </div>
                            
                             <div class="text-white bg-primary rounded position-absolute popular-promotion-trip" >Promotion</div>

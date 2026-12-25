@@ -57,7 +57,7 @@ class TipPaymentController extends Controller
         // dd($request->all());
         $customerId = $request->session()->get('customerAuth')->id;
         $path = $request->file('avatar')
-                ->store('tipsPaySlip', 'public');
+                ->store('tipsPaySlip', config('filesystems.uploads'));
         date_default_timezone_set('Asia/Phnom_Penh');
         $payment_time=date("Y-m-d h:i:s");
         Tip::where('order_key', $request->order_key)->update([

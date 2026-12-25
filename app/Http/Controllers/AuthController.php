@@ -22,7 +22,7 @@ class AuthController extends Controller
        ]);
 
         if($request->hasFile('avatar')){
-            $fields['role'] = Storage::disk('public')->put('avatars', $request->avatar);
+            $fields['role'] = Storage::disk(config('filesystems.uploads'))->put('avatars', $request->avatar);
         }
 
         $user = User::create($fields);

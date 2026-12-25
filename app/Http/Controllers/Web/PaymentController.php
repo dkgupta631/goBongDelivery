@@ -63,7 +63,7 @@ class PaymentController extends Controller
         $customerId = $request->session()->get('customerAuth')->id;
 
         $path = $request->file('avatar')
-                ->store('paymentSlip', 'public');
+                ->store('paymentSlip', config('filesystems.uploads'));
 
         StorOrder::where('order_key', $request->order_key)->update([
             'order_status'    => 'ordered',

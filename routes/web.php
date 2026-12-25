@@ -21,7 +21,7 @@ use App\Models\Review;
 // });
 
 // http://127.0.0.1:8000/livewire
-    Route::get('/livewire', HomePage::class)->name('home');
+    Route::get('/livewire', HomePage::class)->name('livewire.home');
 
     Route::get('lang', [LanguageController::class, 'change'])->name("change.lang");
 

@@ -9,7 +9,7 @@
                         @foreach($shopLists as $key => $row)
                             <div class="border border-primary rounded position-relative vesitable-item">
                                 <div class="vesitable-img">
-                                    <img src="{{ asset('storage/'.$row->stor_photo) ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img img-fluid w-100 rounded-top" alt="">
+                                    <img src="{{ Storage::disk(config('filesystems.uploads'))->url($row->stor_photo ?? '') ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img img-fluid w-100 rounded-top" alt="">
                                 </div>
                                 <div class="text-white bg-primary rounded position-absolute popular-promotion-trip" style="top: 10px; right: 10px;">Promotion</div>
                                 <div class="p-4 rounded-bottom">

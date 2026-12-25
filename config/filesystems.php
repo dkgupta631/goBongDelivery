@@ -17,6 +17,19 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Uploads Disk
+    |--------------------------------------------------------------------------
+    |
+    | Holds every uploaded image (stores, foods, payment slips, ...). When the
+    | default disk is a bucket, as on Laravel Cloud, AppServiceProvider points
+    | this at that bucket.
+    |
+    */
+
+    'uploads' => 'public',
+
+    /*
+    |--------------------------------------------------------------------------
     | Filesystem Disks
     |--------------------------------------------------------------------------
     |

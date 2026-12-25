@@ -51,7 +51,7 @@
                                    
                                         @forelse($languages as $language)
                                             <a href="{{ route('change.lang', ['lang' => $language->code]) }}" class="dropdown-item">
-                                                <img src="{{ asset('storage/'.$language->icon) }}" alt="en" height="23px" width="35px" class="flag-css">
+                                                <img src="{{ Storage::disk(config('filesystems.uploads'))->url($language->icon ?? '') }}" alt="en" height="23px" width="35px" class="flag-css">
                                                 <span>{{ $language->name }}</span> 
                                             </a>
                                         @empty

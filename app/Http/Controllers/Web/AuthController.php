@@ -89,7 +89,7 @@ class AuthController extends Controller
 
         // Update picture only if new image uploaded
         if ($request->hasFile('picture')) {
-            $path = $request->file('picture')->store('customers', 'public');
+            $path = $request->file('picture')->store('customers', config('filesystems.uploads'));
             $customer->picture = $path;
         }
         $customer->save();

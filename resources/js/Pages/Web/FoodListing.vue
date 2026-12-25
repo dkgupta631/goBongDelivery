@@ -142,7 +142,7 @@
         <div class="container-fluid page-header py-5"
             :style="{
                 position: 'relative',
-                background: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/storage/${stors.stor_photo}')`,
+                background: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('${$page.props.storageUrl}/${stors.stor_photo}')`,
                 backgroundPosition: 'center center',
                 backgroundSize: 'cover',
                 backgroundRepeat: 'no-repeat',
@@ -163,7 +163,7 @@
                         <!-- Close Button -->
                         <button class="btn-close position-absolute top-0 end-0 m-3" @click="closeModal"></button>
                         <!-- Store Image -->
-                        <img :src="`/storage/${stors.stor_photo}`" alt="Store Image" class="w-100 rounded-3 mb-3"/>
+                        <img :src="`${$page.props.storageUrl}/${stors.stor_photo}`" alt="Store Image" class="w-100 rounded-3 mb-3"/>
                         <!-- Store Info -->
                         <h4 class="fw-bold">{{ stors.translationforvuepage?.stor_name || stors.cuisine }} : <i class="fa fa-star text-secondary"></i> 5.5</h4>
                         <p class="text-muted">{{ stors.translationforvuepage?.desc || '' }}</p>
@@ -254,7 +254,7 @@
                                                                         <div class="col-6">
                                                                         <img
                                                                             v-if="records.food_img"
-                                                                            :src="`/storage/${records.food_img}`"
+                                                                            :src="`${$page.props.storageUrl}/${records.food_img}`"
                                                                             class="img-fluid rounded-circle w-100 food-img"
                                                                             alt=""
                                                                         />
@@ -289,7 +289,7 @@
                                                             <button @click="closePopup" class="btn-close position-absolute top-0 end-0 m-2"></button>
 
                                                             <div class="d-flex justify-content-center">
-                                                                <img :src="`/storage/${selectedFood.food_img}`" class="img-fluid rounded mb-3 cart-popup-img"/>
+                                                                <img :src="`${$page.props.storageUrl}/${selectedFood.food_img}`" class="img-fluid rounded mb-3 cart-popup-img"/>
                                                             </div>
                                                             <h5>{{ selectedFood.translationforvuepage?.food_translation_name || selectedFood.food_name }}</h5>
                                                             <h6>{{ selectedFood.get_currencies?.currency_symbol ?? '฿' }}{{ selectedFood.selling_price }}</h6>

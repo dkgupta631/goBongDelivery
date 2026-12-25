@@ -48,7 +48,7 @@
                                                 <div class="col-6 col-md-4 col-lg-2">
                                                     <div class="rounded position-relative fruite-item">
                                                         <div class="fruite-img">
-                                                            <img src="{{ asset('storage/'.$row->stor_photo) ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
+                                                            <img src="{{ Storage::disk(config('filesystems.uploads'))->url($row->stor_photo ?? '') ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
                                                         </div>
                                                         <div class="text-white bg-secondary  rounded position-absolute promotion-trip" style="">Promotion</div>
                                                         <div class="p-2 border border-secondary border-top-0 rounded-bottom">
@@ -78,7 +78,7 @@
                                                 <div class="col-6 col-md-4 col-lg-2">
                                                     <div class="rounded position-relative fruite-item">
                                                         <div class="fruite-img">
-                                                            <img src="{{ asset('storage/'.$row->stor_photo) ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
+                                                            <img src="{{ Storage::disk(config('filesystems.uploads'))->url($row->stor_photo ?? '') ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
                                                         </div>
                                                         <div class="text-white bg-secondary  rounded position-absolute promotion-trip" style="">Promotion</div>
                                                         <div class="p-2 border border-secondary border-top-0 rounded-bottom">
@@ -108,7 +108,7 @@
                                                 <div class="col-6 col-md-4 col-lg-2">
                                                     <div class="rounded position-relative fruite-item">
                                                         <div class="fruite-img">
-                                                            <img src="{{ asset('storage/'.$row->stor_photo) ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
+                                                            <img src="{{ Storage::disk(config('filesystems.uploads'))->url($row->stor_photo ?? '') ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
                                                         </div>
                                                         <div class="text-white bg-secondary  rounded position-absolute promotion-trip" style="">Promotion</div>
                                                         <div class="p-2 border border-secondary border-top-0 rounded-bottom">
@@ -138,7 +138,7 @@
                                                 <div class="col-6 col-md-4 col-lg-2">
                                                     <div class="rounded position-relative fruite-item">
                                                         <div class="fruite-img">
-                                                            <img src="{{ asset('storage/'.$row->stor_photo) ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
+                                                            <img src="{{ Storage::disk(config('filesystems.uploads'))->url($row->stor_photo ?? '') ?? 'http://127.0.0.1:8000/website/assets/img/fruite-item-5.jpg' }}" class="promotion-img w-100 rounded-top" alt="">
                                                         </div>
                                                         <div class="text-white bg-secondary  rounded position-absolute promotion-trip" style="">Promotion</div>
                                                         <div class="p-2 border border-secondary border-top-0 rounded-bottom">

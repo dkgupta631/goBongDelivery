@@ -113,7 +113,7 @@ onMounted(() => {
             <!-- FIRST POPUP -->
             <div v-if="showFirstPopup" class="popup-overlay d-flex align-items-center justify-content-center">
             <div class="popup-content position-relative">
-                <img :src="`/storage/${props.popups[0].popup_img}`" class="popup-image" alt="Popup 1" />
+                <img :src="`${$page.props.storageUrl}/${props.popups[0].popup_img}`" class="popup-image" alt="Popup 1" />
                 <button @click="closeFirstPopup" class="close-btn">✕</button>
             </div>
             </div>
@@ -121,7 +121,7 @@ onMounted(() => {
             <!-- SECOND POPUP -->
             <div v-if="showSecondPopup && props.popups.length == 2" class="popup-overlay d-flex align-items-center justify-content-center">
             <div class="popup-content position-relative">
-                <img :src="`/storage/${props.popups[1].popup_img}`" class="popup-image" alt="Popup 2" />
+                <img :src="`${$page.props.storageUrl}/${props.popups[1].popup_img}`" class="popup-image" alt="Popup 2" />
                 <button @click="closeSecondPopup" class="close-btn">✕</button>
             </div>
             </div>
@@ -330,7 +330,7 @@ onMounted(() => {
                                             <div class="rounded position-relative fruite-item">
                                                 
                                                 <div class="fruite-img" @click="openMenu(stor.id)">
-                                                    <img  v-if="stor.stor_photo" :src="`/storage/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
+                                                    <img  v-if="stor.stor_photo" :src="`${$page.props.storageUrl}/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
                                                      <!-- Closed Shop Overlay -->
                                                         <div v-if="stor.openStatus == 0" class="closed-overlay d-flex align-items-center justify-content-center" >
                                                             <span class="text-white fw-bold fs-5">{{ $page.props.translations.Closed }}</span>
@@ -358,7 +358,7 @@ onMounted(() => {
                                             <div class="rounded position-relative fruite-item">
                                                 <a href="#ddddd">
                                                 <div class="fruite-img" @click="openMenu(stor.id)">
-                                                    <img  v-if="stor.stor_photo" :src="`/storage/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
+                                                    <img  v-if="stor.stor_photo" :src="`${$page.props.storageUrl}/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
                                                      <!-- Closed Shop Overlay -->
                                                         <div v-if="stor.openStatus == 0" class="closed-overlay d-flex align-items-center justify-content-center" >
                                                             <span class="text-white fw-bold fs-5">{{ $page.props.translations.Closed }}</span>
@@ -386,7 +386,7 @@ onMounted(() => {
                                             <div class="rounded position-relative fruite-item">
                                                 <a href="#ddddd">
                                                 <div class="fruite-img" @click="openMenu(stor.id)">
-                                                    <img  v-if="stor.stor_photo" :src="`/storage/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
+                                                    <img  v-if="stor.stor_photo" :src="`${$page.props.storageUrl}/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
                                                      <!-- Closed Shop Overlay -->
                                                         <div v-if="stor.openStatus == 0" class="closed-overlay d-flex align-items-center justify-content-center" >
                                                             <span class="text-white fw-bold fs-5">{{ $page.props.translations.Closed }}</span>

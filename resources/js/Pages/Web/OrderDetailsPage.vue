@@ -581,7 +581,7 @@
 
                                             <td scope="row">
                                                 <div class="d-flex align-items-center" @click="openFoodDetails(records.stor_food_records)">
-                                                    <img  v-if="records.stor_food_records?.food_img" :src="`/storage/${records.stor_food_records.food_img}`" 
+                                                    <img  v-if="records.stor_food_records?.food_img" :src="`${$page.props.storageUrl}/${records.stor_food_records.food_img}`" 
                                                     class="img-fluid rounded-circle" style="width: 80px; height: 80px;" alt=""> 
                                                     &nbsp;<i class="fa fa-times"></i><b>{{ records.f_qty }}</b>
                                                 </div>
@@ -690,7 +690,7 @@
             <button @click="closePopup" class="btn-close position-absolute top-0 end-0 m-2"></button>
 
             <div class="d-flex justify-content-center">
-                <img :src="`/storage/${selectedFood.food_img}`" class="img-fluid rounded mb-3 cart-popup-img"/>
+                <img :src="`${$page.props.storageUrl}/${selectedFood.food_img}`" class="img-fluid rounded mb-3 cart-popup-img"/>
             </div>
             <h5>{{ selectedFood.translationforvuepage?.food_translation_name || selectedFood.food_name }}</h5>
             <p>{{ selectedFood.translationforvuepage?.food_desc || selectedFood.food_desc }}</p>

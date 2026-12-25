@@ -60,7 +60,7 @@
                                             <div class="rounded position-relative fruite-item">
                                                 
                                                 <div class="fruite-img" @click="openMenu(stor.id)">
-                                                    <img  v-if="stor.stor_photo" :src="`/storage/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
+                                                    <img  v-if="stor.stor_photo" :src="`${$page.props.storageUrl}/${stor.stor_photo}`" class="promotion-img img-fluid w-100 rounded-top" alt="">
                                                      <!-- Closed Shop Overlay -->
                                                         <div v-if="stor.openStatus == 0" class="closed-overlay d-flex align-items-center justify-content-center" >
                                                             <span class="text-white fw-bold fs-5">{{ $page.props.translations.Closed }}</span>
